@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magical Pet Sanctuary</title>
+    <link rel="stylesheet" href="pet.css">
+ </head>
+ <body>
+     <header>
+        <h1>Magical Pet Sanctuary</h1>
+        <button id="open-form-btn"> Adopt a Pet 🐾</button>
+     </header>
+      <div id="modal" class="modal">
+        <div class="modal-content">
+            <h2> Adopt a Pet 🐾</h2>
+            <form id="pet-form">
+                <input type="text" id="pet-name" placeholder="Pet Name" required>
+                <select id="pet-type" required>
+                    <option value="">Select Pet Type</option>
+                    <option value="Dragon">Dragon 🐉</option>
+                    <option value="Unicorn">Unicorn 🦄</option>
+                    <option value="Phoenix">Phoenix 🔥</option>
+                    <option value="Fairy">Fairy 🧚</option>
+                    <option value="Griffin">Griffin 🦅</option>
+                </select>
+                <input type="text" id="pet-color" placeholder="Pet Color (e.g., rainbow, Gold)" required>
+                <textarea id="pet-desc" placeholder="Short Description..." required></textarea>
+                <div class="form-buttons">
+                <button type="submit">Submit</button>
+                <button type="button" id="close-form-btn">Cancel</button>
+            </form>
+        </div>
+      </div>
+ </body>
+</html>
